@@ -5,3 +5,7 @@ h3{
     height: 200px;
     text-align: center;
 }
+p{
+    background-color: aquamarine;
+    color: bisque;
+}
